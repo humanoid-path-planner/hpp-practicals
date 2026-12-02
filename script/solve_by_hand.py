@@ -5,7 +5,6 @@ from grasp_ball import (  # noqa: F401
     q_init,
     robot,
     transition_grasp_ball,
-    v,
 )
 
 # Warning, this script is provided only as an example. The loop below never
@@ -13,7 +12,7 @@ from grasp_ball import (  # noqa: F401
 success = False
 trial = 0
 while not success:
-    paths = list()
+    paths = []
     print(f"trial {trial}")
     trial += 1
     q = problem.configurationShooter().shoot()
